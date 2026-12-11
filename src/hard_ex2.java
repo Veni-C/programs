@@ -37,7 +37,7 @@ class Transaction {
     }
 }
 
-public class Ecommerce {
+public class hard_ex2 {
     void main() {
 
         List<Transaction> transactions = Arrays.asList(
