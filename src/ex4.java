@@ -1,10 +1,11 @@
-//program to implement method refernce
+//program to implement method refernce particular and arbitary object
 import java.util.stream.*;
 import java.util.*;
 class printer
 {
     void display(String s)
     {
+
         System.out.println(s);
     }
 }
@@ -13,10 +14,12 @@ class employee
     String n;
     employee(String n)
     {
+
         this.n=n;
     }
     boolean check()
     {
+
         return this.n.length()<10;
     }
 }

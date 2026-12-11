@@ -1,4 +1,4 @@
-//small programs
+//combination of functional interface and stream
 import java.util.function.*;
 import java.util.*;
 class stu
