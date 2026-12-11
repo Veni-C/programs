@@ -40,25 +40,21 @@ public class hard_ex {
 void main()
 {
     List<Employee> employees = Arrays.asList(
-            new Employee(1, "Arun", "IT", 80000, 25,
-                    LocalDate.of(2022, 5, 10),
-                    Arrays.asList("Java", "SQL", "Spring")), new Employee(2, "Bala", "IT", 90000, 28,
-                    LocalDate.of(2021, 3, 15),
-                    Arrays.asList("Java", "Python", "SQL")), new Employee(3, "Charan", "IT", 70000, 24,
-                    LocalDate.of(2023, 1, 20),
-                    Arrays.asList("Java", "React")), new Employee(4, "David", "HR", 50000, 30,
-                    LocalDate.of(2020, 7, 12),
-                    Arrays.asList("Communication", "Excel")), new Employee(5, "Elan", "HR", 60000, 27,
-                    LocalDate.of(2022, 8, 18),
-                    Arrays.asList("Excel", "Management")), new Employee(6, "Farhan", "HR", 55000, 26,
-                    LocalDate.of(2021, 11, 5),
-                    Arrays.asList("Communication", "Java")), new Employee(7, "Gokul", "Finance", 75000, 29,
-                    LocalDate.of(2019, 4, 25),
-                    Arrays.asList("Excel", "SQL")), new Employee(8, "Hari", "Finance", 85000, 31,
-                    LocalDate.of(2018, 9, 14),
-                    Arrays.asList("SQL", "Python")), new Employee(9, "Ishan", "Finance", 65000, 23,
-                    LocalDate.of(2023, 6, 1),
-                    Arrays.asList("Java", "Excel"))
+
+            new Employee(1, "Arun", "IT", 80000, 25, LocalDate.of(2022, 5, 10),
+                    Arrays.asList("Java", "SQL", "Spring")),
+
+            new Employee(2, "Bala", "IT", 90000, 28, LocalDate.of(2021, 3, 15),
+                    Arrays.asList("Java", "Python", "SQL")),
+
+            new Employee(3, "Charan", "IT", 70000, 24, LocalDate.of(2023, 1, 20),
+                    Arrays.asList("Java", "React")),
+
+            new Employee(4, "David", "HR", 50000, 30, LocalDate.of(2020, 7, 12),
+                    Arrays.asList("Communication", "Excel")),
+
+            new Employee(5, "Elan", "HR", 60000, 27, LocalDate.of(2022, 8, 18),
+                    Arrays.asList("Excel", "Management"))
     );
 Map<String,List<String>> dept_group=employees.stream().collect(Collectors.groupingBy(d->d.department,Collectors.mapping(n -> n.name, Collectors.toList())));
 System.out.println(dept_group);
