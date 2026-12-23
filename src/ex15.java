@@ -1,4 +1,4 @@
-//to implement completablefuture
+//to implement longadder, doubleadder
 import java.util.concurrent.atomic.*;
 
 class ex15 {
