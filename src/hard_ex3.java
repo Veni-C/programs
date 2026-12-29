@@ -16,7 +16,7 @@ class Product {
         this.name = name;
         this.category = category;
         this.price = price;
-    }
+    }}
 public class hard_ex3{
     void main()
     {
@@ -108,5 +108,5 @@ public class hard_ex3{
                 ));
 
         System.out.println("5. Partitioned Avg Temps: " + avg_temps);
-    }}
+    }
 }
