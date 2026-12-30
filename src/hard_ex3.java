@@ -1,4 +1,4 @@
-// Requirements:
+
 // 1. Remove duplicate transactions, keep only "SUCCESS" with amount > 100, and extract sorted IDs.
 // 2. Flatten nested department employee skills into a sorted list of unique uppercase skills.
 // 3. Group products by category and map each category to product names costing more than 200.
