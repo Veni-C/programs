@@ -38,8 +38,6 @@ public class hard_ex3{
 
         System.out.println("1. Valid Transaction IDs: " + valid_tx_ids);
 
-
-        // --- 2. Flattening Nested Data (flatMap) ---
         Map<String, List<List<String>>> dept_skills = Map.of(
                 "Engineering", Arrays.asList(Arrays.asList("Java", "SQL"), Arrays.asList("Java", "Docker")),
                 "Data", Arrays.asList(Arrays.asList("Python", "SQL"), Arrays.asList("Spark"))
@@ -56,7 +54,6 @@ public class hard_ex3{
         System.out.println("2. Unique Company Skills: " + unique_skills);
 
 
-        // --- 3. Grouping and Downstream Aggregation ---
         List<Product> products = Arrays.asList(
                 new Product("Laptop", "Electronics", 1200.0),
                 new Product("Mouse", "Electronics", 25.0),
@@ -79,8 +76,6 @@ public class hard_ex3{
 
         System.out.println("3. Products > 200 by Category: " + expensive_by_category);
 
-
-        // --- 4. Merging and Summing Maps ---
         Map<String, Integer> warehouse_a = Map.of("Apples", 50, "Bananas", 30, "Oranges", 20);
         Map<String, Integer> warehouse_b = Map.of("Bananas", 40, "Oranges", 10, "Grapes", 60);
 
@@ -96,8 +91,6 @@ public class hard_ex3{
 
         System.out.println("4. Merged Inventory: " + total_inventory);
 
-
-        // --- 5. Partitioning and Custom Reduction ---
         List<Integer> temps = Arrays.asList(18, 22, 31, 15, 29, 35, 12);
 
         Map<Boolean, Double> avg_temps = temps.stream()
